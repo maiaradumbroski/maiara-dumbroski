@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo da Erva-Mate</title>
+    <style>
+        /* Configurações Gerais e Cores */
+        :root {
+            --verde-escuro: #5a2756;
+            --verde-claro: #8fbc8f;
+            --creme: #f5f5dc;
+            --texto-escuro: #2f4f4f;
+            --branco: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #faf9f6;
+            color: var(--texto-escuro);
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho (Header) */
+        header {
+            background-color: var(--verde-escuro);
+            color: var(--branco);
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Seção Principal */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Seções de Conteúdo */
+        section {
+            background-color: var(--branco);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--verde-escuro);
+        }
+
+        h2 {
+            color: var(--verde-escuro);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        /* Grid de Bebidas */
+        .grid-bebidas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 6px;
+            border: 1px solid #e0e0e0;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--verde-claro);
+        }
+
+        .card h3 {
+            color: var(--verde-escuro);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Lista de Benefícios */
+        ul {
+            list-style-type: none;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "🌿";
+            position: absolute;
+            left: 0;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--verde-escuro);
+            color: var(--branco);
+            text-align: center;
+            padding: 1.5rem 1rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>A Erva-Mate</h1>
+        <p>A planta que move tradições, sabor e energia na América do Sul</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="historia">
+            <h2>Origem e História</h2>
+            <p>A <strong>Erva-Mate</strong> (<em>Ilex paraguariensis</em>) é uma árvore nativa da região subtropical da América do Sul. Muito antes da chegada dos colonizadores europeus, as folhas dessa planta já eram utilizadas pelos povos indígenas <strong>Guarani</strong> e <strong>Kaingang</strong>, que a consumiam como uma bebida sagrada, energética e medicinal.</p>
+            <p>Com o tempo, o hábito cruzou fronteiras e se tornou um pilar cultural em vários países, virando sinônimo de hospitalidade e união.</p>
+        </section>
+
+        <section id="consumo">
+            <h2>Principais Formas de Consumo</h2>
+            <p>Dependendo da região e da moagem da folha, a erva-mate se transforma em bebidas completamente diferentes:</p>
+            
+            <div class="grid-bebidas">
+                <div class="card">
+                    <h3>Chimarrão</h3>
+                    <p>Típico do Sul do Brasil, Uruguai e Argentina. Consumido quente em uma cuia, com uma bomba. Tem sabor amargo marcante e propriedades revigorantes.</p>
+                </div>
+                <div class="card">
+                    <h3>Tereré</h3>
+                    <p>Muito popular no Paraguai e no Centro-Oeste brasileiro. É a versão da erva-mate preparada com água bem gelada ou suco de limão/hortelã, perfeita para dias quentes.</p>
+                </div>
+                <div class="card">
+                    <h3>Chá Mate</h3>
+                    <p>Feito com as folhas tostadas da planta. É muito consumido gelado nas praias cariocas ou quente no inverno, apresentando um sabor mais suave e adocicado.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="beneficios">
+            <h2>Benefícios para a Saúde</h2>
+            <p>Além do valor cultural, a erva-mate é considerada um superalimento devido às suas propriedades nutricionais:</p>
+            <ul>
+                <li><strong>Rica em Antioxidantes:</strong> Ajuda a combater o envelhecimento celular.</li>
+                <li><strong>Energético Natural:</strong> Contém cafeína, melhorando o foco, a concentração e a disposição.</li>
+                <li><strong>Auxilia na Digestão:</strong> Estimula a liberação de sucos digestivos.</li>
+                <li><strong>Ação Diurética:</strong> Ajuda a eliminar toxinas do organismo.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 - Website sobre a Cultura da Erva-Mate. Feito com fins educativos.</p>
+    </footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universo da Erva-Mate | Galeria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Cultura da Erva-Mate</h1>
+        <p>Explore a tradição, a colheita e o preparo do nosso ouro verde.</p>
+    </header>
+
+    <main class="gallery-container">
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?w=600" alt="Cuia de chimarrão tradicional">
+            <div class="overlay"><span>Chimarrão Tradicional</span></div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=600" alt="Folhas frescas de erva-mate">
+            <div class="overlay"><span>Folhas de Erva-Mate</span></div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1597481499750-3e6b22637e12?w=600" alt="Preparo do mate quente">
+            <div class="overlay"><span>O Preparo</span></div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1545048702-79362596cdc9?w=600" alt="Plantação de erva-mate">
+            <div class="overlay"><span>Plantação / Ervatal</span></div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?w=600" alt="Tereré gelado refrescante">
+            <div class="overlay"><span>Tereré Gelado</span></div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?w=600" alt="Bomba de chimarrão em detalhe">
+            <div class="overlay"><span>Detalhes da Tradição</span></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Universo da Erva-Mate. Feito com orgulho sulista.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></scri
